@@ -37,3 +37,7 @@ if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 	// Last update check (Plugin Update Checker).
 	delete_site_option( 'external_updates-wp-scroll-words' );
 } )();
+
+// Tells the centre that the plugin is gone (beacon/README.md).
+require_once __DIR__ . '/beacon/load.php';
+Relevant_Beacon_Loader::uninstall( 'wp-scroll-words' );

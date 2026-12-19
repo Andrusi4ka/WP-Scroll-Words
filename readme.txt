@@ -4,7 +4,7 @@ Tags: scroll, text, animation, lightbox, wpbakery
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,7 +24,13 @@ WP Scroll Words adds a "WP Scroll Words" menu where you write texts and show the
 * Updates come from the plugin's GitHub releases and show up under Plugins like any other update.
 * Deleting the plugin removes its texts and settings. Photos stay in the media library.
 
+Reports to Relevant: once a day, and when one of Relevant's plugins is installed, updated, switched on or off or deleted, the site tells Relevant AS its address, its WordPress and PHP versions, the plugin's version and the newer one WordPress offers, how many users of each role have access, and the role (never the name) of the user behind the change; also what the plugin says of itself: its description, author, requirements, latest changes and the pictures of its README. This is how Relevant knows where a fix is needed. Relevant can ask the site to report or to update the plugin. Nothing runs on the site's own pages.
+
 == Changelog ==
+
+= 1.1.0 =
+* Reports to Relevant: the site tells Relevant AS which version of WP Scroll Words it has and when it is installed, updated, switched on or off or deleted, so Relevant knows where an update is needed, and can update it from afar. No texts or photos are sent; what is sent is listed in the plugin's description. The texts work as before.
+* Updates: the site reads one small file of the latest release instead of asking GitHub's API, which allows few requests from one server. No more "Could not determine if updates are available" (HTTP status code: 403) where many sites or plugins share a server. This update itself may still meet it once: try again an hour later.
 
 = 1.0.1 =
 * Fix: with "Open photos in lightbox" on, the photos hung below the line and pushed the lines apart; they now sit on the line as without it.

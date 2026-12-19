@@ -17,3 +17,4 @@ The user wants it **minimal** and files **small**. Removed on purpose — do not
 - Capabilities are given at run time (`user_has_cap`), never written into roles.
 - Front-end assets load only where a text is (`wp_enqueue_*` inside the shortcode); the lightbox only for texts with it on.
 - Breakpoints: tablet ≤ 1024px, mobile ≤ 767px (as Woodmart's).
+- **Beacon and updates** (since 1.1.0): `beacon/` reports to Relevant's Plugin Monitor, registered in `wp-scroll-words.php` with `WPSW_Access::EDIT`; the same folder in every plugin, never change it here (least of all `public_key` and `address_file`). The centre shows `docs/icon.svg` and the pictures in README.md (from the release's tag), so README.md is in the zip and `docs/` is not. Sites read the release's `update.json` (made by `.github/update-json.php` from the header and `readme.txt`), not GitHub's API; a git working copy gets no updates (`wpsw_is_working_copy()`).
